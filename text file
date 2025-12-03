@@ -1,0 +1,27 @@
+ import java.util.*;
+
+class WordCount {
+    public static void<String, Integer> freq = new HashMap<>();
+
+        for (String w : words) {
+            if (freq.containsKey(w)) {
+                freq.put(w, freq.get(w) + 1);
+            } else {
+                fr main(String[] args) {
+        String sentence = "java is fun and java is simple";
+
+        String[] words = sentence.split(" ");
+        HashMapeq.put(w, 1);
+            }
+        }
+
+        for (String key : freq.keySet()) {
+            System.out.println(key + " → " + freq.get(key));
+        }
+    }
+}
+
+
+            
+
+}
